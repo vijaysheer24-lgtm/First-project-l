@@ -1,0 +1,16 @@
+# Node.js
+node_modules/
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+
+# General
+*.log
+*.tmp
+*.temp
+*.swp
+*.bak
